@@ -1,0 +1,156 @@
+TransactionDate,AccountID,AccountName,DepartmentID,TransactionDescription,Amount,TransactionType
+05/21/2026,5200,Benefits,101,Pymt to CloudCore AWS,11162.02,Debit
+05/14/2026,5100,Salaries,101,Vendor payment - Office Supplies Inc,1541.37,Debit
+05/14/2026,6200,Marketing Spend,404,Payment to Metro Travel,8900.6,Debit
+05/31/2026,6400,Office Supplies,101,SecureSoft invoice,"$1,527.28",Debit
+05/15/2026,6700,Training,101,Vendor payment - PeopleFirst Payroll,14600.77,Debit
+05/19/2026,6200,Marketing Spend,606,CloudCore AWS invoice,1182.89,Debit
+05/15/2026,6400,Office Supplies,202,CloudCore AWS invoice,5647.19,Debit
+05/06/2026,6600,Cloud Hosting,404,FlexSpace Rent services,4158.73,Debit
+05/02/2026,6200,Marketing Spend,707,CloudCore AWS invoice,626.69,Debit
+05/11/2026,6200,Marketing Spend,606,SkillUp Training services,7563.58,Debit
+05/18/2026,6300,Travel,606,LegalWorks LLP monthly charge,8831.1,Debit
+05/03/2026,5100,Salaries,707,TechPro Consultants services,1778.29,Debit
+05/15/2026,6700,Training,303,Payment to CloudCore AWS,14570.51,Debit
+05/21/2026,6400,Office Supplies,101,Payment to PeopleFirst Payroll,4508.48,Debit
+05/04/2026,6300,Travel,707,Pymt to LegalWorks LLP,9638.4,Debit
+05/17/2026,5100,Salaries,505,PeopleFirst Payroll invoice,-4963.72,Credit
+05/03/2026,5200,Benefits,606,Vendor payment - Metro Travel,-7366.96,Credit
+05/09/2026,6700,Training,707,Vendor payment - BrightAds Media,9157.92,Debit
+05/12/2026,6600,Cloud Hosting,,Payment to LegalWorks LLP,6854.57,Debit
+05/01/2026,5200,Benefits,,Payment to LegalWorks LLP,9521.88,Debit
+05/07/2026,6700,Training,202,Vendor payment - SkillUp Training,10891.79,Debit
+05/04/2026,5200,Benefits,606,Office Supplies Inc monthly charge,6551.11,Debit
+05/13/2026,6400,Office Supplies,707,Pymt to FlexSpace Rent,12945.84,Debit
+05/08/2026,5200,Benefits,404,Payment to Office Supplies Inc,"12,149.13",Debit
+05/03/2026,6200,Marketing Spend,202,Office Supplies Inc monthly charge,"$6,185.25",Debit
+05/13/2026,6300,Travel,707,FlexSpace Rent services,11809.17,Debit
+05/07/2026,5100,Salaries,,Office Supplies Inc invoice,-11075.7,Credit
+05/17/2026,6100,Software Subscriptions,101,Pymt to CloudCore AWS,14417.57,Debit
+05/04/2026,6800,Facilities,202,Payment to TechPro Consultants,-8746.95,Credit
+05/09/2026,6200,Marketing Spend,606,Metro Travel monthly charge,10785.45,Debit
+05/25/2026,5200,Benefits,101,Payment to CloudCore AWS,6955.54,Debit
+05/12/2026,5200,Benefits,202,Vendor payment - PeopleFirst Payroll,5637.48,Debit
+05/01/2026,6700,Training,303,Pymt to PeopleFirst Payroll,"$13,986.58",Debit
+05/18/2026,6100,Software Subscriptions,303,BrightAds Media invoice,4334.08,Debit
+05/09/2026,5100,Salaries,101,Payment to Office Supplies Inc,9569.12,Debit
+05/06/2026,6600,Cloud Hosting,505,Payment to CloudCore AWS,10629.16,Debit
+05/02/2026,6400,Office Supplies,505,Payment to PeopleFirst Payroll,8355.0,Debit
+05/02/2026,6400,Office Supplies,202,FlexSpace Rent invoice,10278.69,Debit
+05/05/2026,6200,Marketing Spend,,Pymt to TechPro Consultants,2563.15,Debit
+05/30/2026,6500,Professional Services,707,Pymt to PeopleFirst Payroll,10098.12,Debit
+05/02/2026,6600,Cloud Hosting,202,PeopleFirst Payroll invoice,3113.66,Debit
+05/22/2026,6200,Marketing Spend,404,LegalWorks LLP invoice,5024.69,Debit
+05/18/2026,6400,Office Supplies,101,Pymt to SecureSoft,1862.83,Debit
+05/14/2026,6400,Office Supplies,606,Vendor payment - CloudCore AWS,11828.46,Debit
+05/23/2026,6500,Professional Services,101,BrightAds Media services,"$7,870.82",Debit
+05/22/2026,6400,Office Supplies,505,PeopleFirst Payroll services,4811.65,Debit
+05/23/2026,6300,Travel,505,Metro Travel monthly charge,2040.22,Debit
+05/01/2026,6300,Travel,303,Vendor payment - LegalWorks LLP,3271.21,Debit
+05/16/2026,6100,Software Subscriptions,606,SecureSoft services,1409.21,Debit
+05/22/2026,6300,Travel,202,Payment to BrightAds Media,12127.46,Debit
+05/15/2026,6500,Professional Services,606,SkillUp Training monthly charge,8698.71,Debit
+05/29/2026,5200,Benefits,707,FlexSpace Rent services,6463.42,Debit
+05/04/2026,6600,Cloud Hosting,202,Vendor payment - SecureSoft,12051.04,Debit
+05/27/2026,6700,Training,404,Pymt to SkillUp Training,12483.95,Debit
+05/09/2026,6700,Training,404,Payment to PeopleFirst Payroll,9457.21,Debit
+05/03/2026,6100,Software Subscriptions,,BrightAds Media services,3584.23,Debit
+05/14/2026,5100,Salaries,202,Vendor payment - Office Supplies Inc,12518.43,Debit
+05/01/2026,6400,Office Supplies,303,FlexSpace Rent monthly charge,11339.11,Debit
+05/08/2026,6600,Cloud Hosting,202,LegalWorks LLP monthly charge,4203.09,Debit
+05/27/2026,6600,Cloud Hosting,202,SecureSoft monthly charge,"$14,713.72",Debit
+05/21/2026,6500,Professional Services,202,TechPro Consultants invoice,13022.74,Debit
+05/29/2026,6500,Professional Services,303,CloudCore AWS invoice,"11,317.35",Debit
+05/31/2026,6400,Office Supplies,202,Office Supplies Inc services,9804.64,Debit
+05/01/2026,6800,Facilities,202,Payment to SecureSoft,3692.39,Debit
+05/12/2026,6100,Software Subscriptions,505,Payment to Metro Travel,"$9,167.63",Debit
+05/01/2026,6300,Travel,,BrightAds Media monthly charge,10208.61,Debit
+05/04/2026,6300,Travel,707,Vendor payment - Office Supplies Inc,10311.25,Debit
+05/17/2026,6400,Office Supplies,101,Payment to TechPro Consultants,12766.2,Debit
+05/23/2026,6100,Software Subscriptions,404,PeopleFirst Payroll services,2765.63,Debit
+05/15/2026,6500,Professional Services,707,Pymt to CloudCore AWS,11005.74,Debit
+05/19/2026,6800,Facilities,606,Metro Travel invoice,-5777.99,Credit
+05/09/2026,6800,Facilities,606,Vendor payment - BrightAds Media,13219.59,Debit
+05/25/2026,6200,Marketing Spend,606,Office Supplies Inc monthly charge,7219.98,Debit
+05/10/2026,6800,Facilities,303,FlexSpace Rent monthly charge,7177.92,Debit
+05/09/2026,6200,Marketing Spend,101,FlexSpace Rent services,10861.07,Debit
+05/24/2026,6600,Cloud Hosting,303,Vendor payment - SecureSoft,"$10,910.09",Debit
+05/07/2026,6300,Travel,202,FlexSpace Rent services,"$5,509.08",Debit
+05/02/2026,6700,Training,303,CloudCore AWS monthly charge,10506.65,Debit
+05/15/2026,6400,Office Supplies,202,CloudCore AWS monthly charge,"14,487.64",Debit
+05/21/2026,5100,Salaries,202,CloudCore AWS invoice,"$2,365.58",Debit
+05/25/2026,6500,Professional Services,505,Vendor payment - TechPro Consultants,9002.48,Debit
+05/14/2026,6300,Travel,505,CloudCore AWS services,9372.26,Debit
+05/22/2026,5200,Benefits,202,Pymt to Office Supplies Inc,3712.0,Debit
+05/02/2026,6200,Marketing Spend,303,CloudCore AWS monthly charge,10648.29,Debit
+05/21/2026,6800,Facilities,606,Payment to FlexSpace Rent,12088.0,Debit
+05/05/2026,5200,Benefits,101,SecureSoft services,2613.95,Debit
+05/10/2026,6500,Professional Services,,Payment to SecureSoft,7582.01,Debit
+05/09/2026,5100,Salaries,101,Vendor payment - SecureSoft,3549.53,Debit
+05/09/2026,6800,Facilities,101,Vendor payment - SkillUp Training,11482.17,Debit
+05/21/2026,6600,Cloud Hosting,101,CloudCore AWS invoice,7129.65,Debit
+05/10/2026,6500,Professional Services,707,Payment to LegalWorks LLP,"$-11,443.42",Credit
+05/25/2026,6500,Professional Services,707,FlexSpace Rent services,"$7,791.75",Debit
+05/17/2026,6400,Office Supplies,505,Payment to BrightAds Media,11383.18,Debit
+05/29/2026,6600,Cloud Hosting,101,Pymt to Metro Travel,$578.71,Debit
+05/14/2026,5200,Benefits,202,CloudCore AWS monthly charge,14885.02,Debit
+05/10/2026,6700,Training,606,BrightAds Media monthly charge,4210.36,Debit
+05/20/2026,6700,Training,606,TechPro Consultants invoice,13207.99,Debit
+05/01/2026,6300,Travel,606,SkillUp Training services,4583.55,Debit
+05/11/2026,6700,Training,707,BrightAds Media invoice,8219.94,Debit
+05/28/2026,6500,Professional Services,101,TechPro Consultants monthly charge,4874.92,Debit
+05/05/2026,6600,Cloud Hosting,101,CloudCore AWS invoice,2024.76,Debit
+05/15/2026,5100,Salaries,606,Pymt to CloudCore AWS,2290.71,Debit
+05/23/2026,6500,Professional Services,606,FlexSpace Rent services,1342.68,Debit
+05/25/2026,6600,Cloud Hosting,707,Pymt to PeopleFirst Payroll,8184.09,Debit
+05/04/2026,5200,Benefits,404,Payment to Office Supplies Inc,"$2,620.52",Debit
+05/12/2026,6400,Office Supplies,404,Vendor payment - Metro Travel,"$2,311.71",Debit
+05/28/2026,6500,Professional Services,505,Vendor payment - Metro Travel,10294.55,Debit
+05/22/2026,5100,Salaries,,Vendor payment - Metro Travel,7059.01,Debit
+05/10/2026,6500,Professional Services,606,Pymt to TechPro Consultants,"$3,863.96",Debit
+05/13/2026,6800,Facilities,303,Office Supplies Inc invoice,8685.96,Debit
+05/19/2026,5100,Salaries,505,BrightAds Media invoice,11215.81,Debit
+05/20/2026,6300,Travel,606,Metro Travel services,11370.32,Debit
+05/10/2026,6600,Cloud Hosting,101,Payment to PeopleFirst Payroll,8756.67,Debit
+05/26/2026,6700,Training,303,Pymt to PeopleFirst Payroll,8033.16,Debit
+05/10/2026,6400,Office Supplies,707,Pymt to BrightAds Media,1860.27,Debit
+05/31/2026,6700,Training,303,FlexSpace Rent invoice,1491.0,Debit
+05/09/2026,6800,Facilities,404,Payment to BrightAds Media,12362.9,Debit
+05/11/2026,6800,Facilities,202,PeopleFirst Payroll monthly charge,"$9,767.64",Debit
+05/02/2026,5100,Salaries,303,Pymt to FlexSpace Rent,14939.52,Debit
+05/24/2026,6700,Training,404,CloudCore AWS monthly charge,8872.0,Debit
+05/09/2026,5100,Salaries,606,Pymt to LegalWorks LLP,5652.37,Debit
+05/21/2026,6400,Office Supplies,101,Payment to SkillUp Training,6062.37,Debit
+05/01/2026,5100,Salaries,,Vendor payment - BrightAds Media,5102.61,Debit
+05/07/2026,6200,Marketing Spend,303,Vendor payment - Office Supplies Inc,11649.37,Debit
+05/18/2026,6300,Travel,,Payment to Metro Travel,2741.28,Debit
+05/11/2026,5100,Salaries,202,FlexSpace Rent monthly charge,"$4,090.71",Debit
+05/15/2026,6400,Office Supplies,,Pymt to SecureSoft,8965.94,Debit
+05/17/2026,6300,Travel,404,TechPro Consultants monthly charge,"$-9,703.61",Credit
+05/23/2026,6600,Cloud Hosting,101,Pymt to CloudCore AWS,13504.11,Debit
+05/23/2026,6400,Office Supplies,404,FlexSpace Rent monthly charge,"$14,920.22",Debit
+05/23/2026,5200,Benefits,707,Vendor payment - BrightAds Media,9872.49,Debit
+05/27/2026,6600,Cloud Hosting,404,LegalWorks LLP monthly charge,6327.45,Debit
+05/30/2026,6600,Cloud Hosting,101,CloudCore AWS monthly charge,1504.69,Debit
+05/02/2026,6800,Facilities,505,LegalWorks LLP monthly charge,8491.0,Debit
+05/30/2026,5100,Salaries,303,Vendor payment - FlexSpace Rent,9066.09,Debit
+05/04/2026,6400,Office Supplies,707,SecureSoft invoice,8410.54,Debit
+05/25/2026,6800,Facilities,,Vendor payment - PeopleFirst Payroll,10173.4,Debit
+05/30/2026,6400,Office Supplies,,Vendor payment - TechPro Consultants,240.67,Debit
+05/03/2026,6700,Training,202,Pymt to LegalWorks LLP,5736.49,Debit
+05/20/2026,5200,Benefits,101,Payment to CloudCore AWS,2460.36,Debit
+05/15/2026,6500,Professional Services,303,TechPro Consultants invoice,3351.2,Debit
+05/17/2026,6300,Travel,101,Payment to Office Supplies Inc,3424.7,Debit
+05/25/2026,6300,Travel,303,TechPro Consultants services,-5022.62,Credit
+05/17/2026,6700,Training,707,Office Supplies Inc monthly charge,"10,070.52",Debit
+05/11/2026,6800,Facilities,404,PeopleFirst Payroll monthly charge,"$8,664.99",Debit
+05/11/2026,6100,Software Subscriptions,707,LegalWorks LLP services,14222.07,Debit
+05/19/2026,6500,Professional Services,505,LegalWorks LLP services,"1,317.91",Debit
+05/21/2026,5200,Benefits,505,LegalWorks LLP invoice,7722.79,Debit
+05/08/2026,5200,Benefits,202,Pymt to CloudCore AWS,3951.13,Debit
+05/25/2026,6800,Facilities,707,Vendor payment - SecureSoft,8755.1,Debit
+05/19/2026,6200,Marketing Spend,606,CloudCore AWS invoice,1182.89,Debit
+05/15/2026,6700,Training,303,Payment to CloudCore AWS,14570.51,Debit
+05/18/2026,6100,Software Subscriptions,303,BrightAds Media invoice,4334.08,Debit
+05/09/2026,5100,Salaries,101,Vendor payment - SecureSoft,3549.53,Debit
+05/15/2026,5100,Salaries,606,Pymt to CloudCore AWS,2290.71,Debit

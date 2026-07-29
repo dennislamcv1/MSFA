@@ -1,0 +1,10 @@
+
+
+This project converted a manual, error-prone month-end close into a repeatable, automated pipeline. What previously required hours of manual file review, formula-checking, and cross-source reconciliation is now a single Power Query refresh: source connection, cleansing, and merge complete in minutes, with two automated reconciliation controls replacing manual total-checking.
+
+**Quality improvements:** 5 duplicate transactions removed, 25 currency-formatted Amount values corrected, 13 unmapped transactions flagged rather than silently dropped, and 17 non-standardized HR status codes normalized. A five-metric scorecard now gives ongoing visibility (3 Red, 1 Yellow, 1 Green this period), replacing a "we'll find out at close" posture with early warning.
+
+**Recommended next steps:**
+
+1. **Push validation upstream.** Build source-system input controls (e.g., required DepartmentID fields, standardized status dropdowns) so errors are prevented at entry rather than caught and cleaned every month downstream.
+2. **Formalize data stewardship.** Assign named data stewards per source system (GL, Budget, HR) with SLAs for resolving recurring Red-status metrics, turning the scorecard from a reporting artifact into an accountability mechanism.

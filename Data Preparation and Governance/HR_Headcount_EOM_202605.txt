@@ -1,0 +1,42 @@
+EmployeeID|FullName|DepartmentName|Status|HireDate|ManagerID|DepartmentID|Dept_Code
+1001|Avery Johnson|Finance|Active|08/19/2023||101|FIN-101
+1002|Morgan Lee|Finance|Active|07/17/2024|1001|101|FIN-101
+1003|Jordan Patel|Finance|A|06/19/2025|1001|101|FIN-101
+1004|Casey Rivera|Finance|A|04/26/2024|1001|101|FIN-101
+1005|Taylor Smith|Finance|Active|12/22/2022|1001|101|FIN-101
+1006|Riley Chen|Finance|Active|06/01/2021|1001|101|FIN-101
+1007|Quinn Garcia|Finance|A|08/04/2023|1001|101|FIN-101
+1008|Jamie Brown|Marketing|Active|04/27/2021||202|MKT-202
+1009|Skyler Davis|Marketing|A|08/31/2025|1008|202|MKT-202
+1010|Cameron Martinez|Marketing|A|06/07/2021|1008|202|MKT-202
+1011|Parker Wilson|Marketing|Active|06/13/2024|1008|202|MKT-202
+1012|Reese Anderson|Marketing|Active|11/05/2023|1008|202|MKT-202
+1013|Drew Thomas|Marketing|Active|08/06/2023|1008|202|MKT-202
+1014|Kendall Moore|Marketing|Active|02/10/2024|1008|202|MKT-202
+1015|Alex Kim|Information Technology|Active|07/17/2025||303|IT-303
+1016|Sage Thompson|Information Technology|Active|08/27/2024|1015|303|IT-303
+1017|Rowan White|Information Technology|active|10/21/2022|1015|303|IT-303
+1018|Emerson Harris|Information Technology|Active|09/02/2023|1015|303|IT-303
+1019|Finley Clark|Sales|Active|07/12/2023||404|SAL-404
+1020|Hayden Lewis|Sales|Active|07/19/2025|1019|404|SAL-404
+1021|Harper Walker|Sales|A|01/02/2025|1019|404|SAL-404
+1022|Logan Young|Sales|Active|10/31/2023|1019|404|SAL-404
+1023|Bailey King|Sales|active|03/22/2021|1019|404|SAL-404
+1024|Charlie Wright|Operations|Active|06/19/2023||505|OPS-505
+1025|Dakota Scott|Operations|Active|12/07/2023|1024|505|OPS-505
+1026|Elliot Green|Operations|Active|11/22/2021|1024|505|OPS-505
+1027|Frankie Baker|Operations|A|02/03/2023|1024|505|OPS-505
+1028|Jesse Adams|Operations|A|03/05/2023|1024|505|OPS-505
+1029|Kai Nelson|Customer Success|A|10/22/2024||606|CS-606
+1030|Milan Carter|Customer Success|Active|04/18/2021|1029|606|CS-606
+1031|Avery Johnson|Customer Success|A|05/15/2021|1029|606|CS-606
+1032|Morgan Lee|Customer Success|A|07/13/2021|1029|606|CS-606
+1033|Jordan Patel|Customer Success|Active|10/21/2024|1029|606|CS-606
+1034|Casey Rivera|Customer Success|Active|08/05/2022|1029|606|CS-606
+1035|Taylor Smith|Customer Success|A|01/22/2025|1029|606|CS-606
+1036|Riley Chen|Research & Development|A|06/16/2021||707|RD-707
+1037|Quinn Garcia|Research & Development|Active|09/21/2024|1036|707|RD-707
+1038|Jamie Brown|Research & Development|active|12/18/2022|1036|707|RD-707
+1039|Skyler Davis|Research & Development|A|09/05/2024|1036|707|RD-707
+1040|Cameron Martinez|Research & Development|Active|09/22/2021|1036|707|RD-707
+1041|Pat Oldman|Legacy Support|Inactive|02/15/2019||909|LEG-909

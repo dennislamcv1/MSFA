@@ -1,0 +1,14 @@
+Q3 FY2025 — ACTIONABLE RECOMMENDATIONS
+(Recommendation | Supporting Data Point)
+
+1. Validate the Cloud Hosting savings driver.
+   Recommendation: Finance should confirm with IT and Procurement within 30 days whether the $165K in savings reflects a renegotiated structural rate or deferred spend, and build the correct assumption into the Q4 budget to avoid a downside surprise.
+   Supporting Data Point: Cloud Hosting Expense came in $165K under budget (-6.9%) — the single largest favorable variance of any account, and larger than the quarter's entire net favorable result (+$107K). The savings were broad-based across all four business units (Cloud Solutions -$80K/-7.7%, Consumer Electronics -$33K/-6.5%, Retail Operations -$27K/-5.7%, Enterprise Services -$26K/-7.0%), which is consistent with a structural cause but has not yet been confirmed.
+
+2. Launch a targeted Sales performance review in Retail Operations and Enterprise Services.
+   Recommendation: These two business units drove the bulk of the Core Revenue shortfall and ended the quarter net unfavorable; complete a pipeline, pricing, and win-rate review before Q4 begins, tracked monthly against a recovery plan.
+   Supporting Data Point: Enterprise Services (-$12.5K net impact) and Retail Operations (-$12.8K net impact) were the only two business units to end Q3 net unfavorable, while Core Revenue overall missed budget by $98K (-8.4%) — the widest miss of any account — with Retail Operations Sales alone missing by $25.1K in July.
+
+3. Approve the $10M investment, directed at the underperforming business units rather than a company-wide cost-cutting program.
+   Recommendation: Q3's net result was positive and expense discipline is already working; the gap to close is revenue execution in two specific business units, which broad cost-cutting would not fix and could worsen.
+   Supporting Data Point: Q3 closed net favorable at +$107K (+1.0% of budget), and expenses already ran 2.0% under budget — evidence that cost controls are functioning. The shortfall is concentrated in revenue (-1.5% overall, -8.4% in Core Revenue) and in two specific business units, not spread company-wide, so a blanket cost-cutting measure would not address the actual driver of underperformance.

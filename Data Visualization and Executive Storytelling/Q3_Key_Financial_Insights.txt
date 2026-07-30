@@ -1,0 +1,27 @@
+Q3 FY2025 — KEY FINANCIAL INSIGHTS
+(Variance | Primary Driver | Business Implication)
+
+1. Net Q3 Result Is Modestly Favorable, But Masks Two Offsetting Stories
+   Variance: +$107K net favorable (+1.0% of budget)
+   Primary Driver: Expenses ran $151.5K (-2.0%) under budget while revenue also missed budget by $44.4K (-1.5%); the expense savings simply outweighed the revenue shortfall.
+   Business Implication: The positive headline is real but fragile — it was earned through cost discipline, not sales strength, so it should not be read as a signal that revenue execution is on track.
+
+2. Cloud Hosting Savings Are Carrying the Entire Quarter
+   Variance: $165K under budget (-6.9%), the largest favorable variance of any account
+   Primary Driver: Broad-based hosting cost savings across all four business units, likely reflecting a vendor rate change or reduced usage (not yet confirmed with IT/Procurement).
+   Business Implication: This single line exceeds the quarter's total net favorable variance — if it doesn't recur in Q4, the company would need $165K of new savings elsewhere just to break even, making Q4 budget planning highly dependent on this one driver.
+
+3. Core Revenue Missed Budget by the Widest Margin of Any Line Item
+   Variance: -$98K (-8.4%), excluding Subscription Revenue
+   Primary Driver: Broad-based softness in core transactional sales, concentrated in Sales-related cost centers across Retail Operations, Enterprise Services, and Consumer Electronics.
+   Business Implication: This is the clearest red flag in the quarter — a sales execution issue rather than a timing issue — and if it persists into Q4 it will pressure full-year revenue targets.
+
+4. Business Unit Performance Diverged Sharply
+   Variance: Cloud Solutions +$74K and Consumer Electronics +$58K net favorable, vs. Enterprise Services -$12.5K and Retail Operations -$12.8K net unfavorable
+   Primary Driver: Cloud Solutions and Consumer Electronics benefited most from hosting savings and held revenue steadier; Enterprise Services and Retail Operations carried the bulk of the Core Revenue shortfall.
+   Business Implication: A uniform company-wide response (blanket investment or blanket cost-cutting) would misallocate resources — any intervention should be targeted at Enterprise Services and Retail Operations specifically.
+
+5. The Quarter Ended on a Negative Trend
+   Variance: Net impact moved from +$26K (July) to +$131K (August) to -$50K (September)
+   Primary Driver: September's reversal was driven by a pullback in the favorable items (notably hosting savings) combined with continued revenue softness.
+   Business Implication: The September dip is an early warning sign for Q4 and should be monitored monthly rather than assumed to be a one-off, given the board's upcoming resource allocation decision.
